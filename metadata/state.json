@@ -3,74 +3,74 @@
     "ADAUSDT:1m": {
       "backfill_cursor_ms": 1530074340001,
       "first_open_time_ms": 1523937720000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 36676,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929500780
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015564619
     },
     "BNBUSDT:1m": {
       "backfill_cursor_ms": 1512430080001,
       "first_open_time_ms": 1509940440000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 15553,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929509954
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015567158
     },
     "BTCUSDT:1m": {
       "backfill_cursor_ms": 1504798740001,
       "first_open_time_ms": 1502942400000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 11716,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929492303
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015559474
     },
     "DOGEUSDT:1m": {
       "backfill_cursor_ms": 1565923140001,
       "first_open_time_ms": 1562328000000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 21858,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929506596
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015565451
     },
     "ETHUSDT:1m": {
       "backfill_cursor_ms": 1504798740001,
       "first_open_time_ms": 1502942400000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 11716,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929492964
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015560173
     },
     "SOLUSDT:1m": {
       "backfill_cursor_ms": 1606779540001,
       "first_open_time_ms": 1597125600000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 57429,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929495776
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015562275
     },
     "TRXUSDT:1m": {
       "backfill_cursor_ms": 1530074340001,
       "first_open_time_ms": 1528716600000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 8734,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929512768
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015567855
     },
     "XLMUSDT:1m": {
       "backfill_cursor_ms": 1530074340001,
       "first_open_time_ms": 1527759000000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 14334,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929493667
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015560931
     },
     "XRPUSDT:1m": {
       "backfill_cursor_ms": 1530074340001,
       "first_open_time_ms": 1525421460000,
-      "last_repaired_through_ms": 1797929476363,
+      "last_repaired_through_ms": 1798015542625,
       "last_rows_written": 28001,
-      "latest_open_time_ms": 1797929460000,
-      "updated_at_ms": 1797929508328
+      "latest_open_time_ms": 1798015500000,
+      "updated_at_ms": 1798015566401
     }
   }
 }
